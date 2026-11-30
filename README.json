@@ -23,7 +23,7 @@
                     "open_issues": 14,
                     "owner": "unknown-horizons",
                     "repo": "godot-port",
-                    "stars": 919,
+                    "stars": 920,
                     "topics": [
                       "game",
                       "game-development",
@@ -51,7 +51,7 @@
                     "open_issues": 0,
                     "owner": "max99x",
                     "repo": "wutw-public",
-                    "stars": 262,
+                    "stars": 263,
                     "topics": []
                   },
                   "first_seen": "2026-09-13T13:47:09.448Z"
@@ -197,7 +197,7 @@
                     "open_issues": 10,
                     "owner": "HarmonyHoney",
                     "repo": "ROTA",
-                    "stars": 341,
+                    "stars": 342,
                     "topics": [
                       "2d-game",
                       "2d-platformer",
@@ -792,11 +792,11 @@
                     "id": 5616877,
                     "language": "C#",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-29T09:00:54Z",
-                    "open_issues": 539,
+                    "last_commit": "2026-11-30T17:53:49Z",
+                    "open_issues": 536,
                     "owner": "Revolutionary-Games",
                     "repo": "Thrive",
-                    "stars": 3901,
+                    "stars": 3902,
                     "topics": [
                       "biology",
                       "csharp",
@@ -829,7 +829,7 @@
                     "open_issues": 16,
                     "owner": "Quaint-Studios",
                     "repo": "Reia",
-                    "stars": 1011,
+                    "stars": 1014,
                     "topics": [
                       "3d",
                       "3d-game",
@@ -870,7 +870,7 @@
                     "open_issues": 11,
                     "owner": "openfw-game",
                     "repo": "OpenLiberty",
-                    "stars": 497,
+                    "stars": 498,
                     "topics": [
                       "cross-platform",
                       "foss",
@@ -1167,11 +1167,11 @@
                 "id": 202983854,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:42:49Z",
-                "open_issues": 84,
+                "last_commit": "2026-11-30T15:57:00Z",
+                "open_issues": 83,
                 "owner": "Orama-Interactive",
                 "repo": "Pixelorama",
-                "stars": 11249,
+                "stars": 11261,
                 "topics": [
                   "animation",
                   "art",
@@ -1213,7 +1213,7 @@
                 "open_issues": 79,
                 "owner": "mbrlabs",
                 "repo": "Lorien",
-                "stars": 6899,
+                "stars": 6898,
                 "topics": [
                   "drawing-app",
                   "godot-engine",
@@ -1239,10 +1239,10 @@
                 "language": "GDScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T07:16:54Z",
-                "open_issues": 306,
+                "open_issues": 308,
                 "owner": "RodZill4",
                 "repo": "material-maker",
-                "stars": 6355,
+                "stars": 6362,
                 "topics": [
                   "glsl",
                   "godot-engine",
@@ -1272,7 +1272,7 @@
                 "open_issues": 60,
                 "owner": "MewPurPur",
                 "repo": "GodSVG",
-                "stars": 2819,
+                "stars": 2818,
                 "topics": [
                   "blue-fox",
                   "gdscript",
@@ -1332,7 +1332,7 @@
                 "open_issues": 7,
                 "owner": "mhgolkar",
                 "repo": "Arrow",
-                "stars": 1380,
+                "stars": 1381,
                 "topics": [
                   "game-design",
                   "game-development",
@@ -1389,7 +1389,7 @@
                 "open_issues": 7,
                 "owner": "sachinthankachan",
                 "repo": "msdf-atlas-studio",
-                "stars": 8,
+                "stars": 9,
                 "topics": [
                   "freetype",
                   "game-development",
@@ -1519,10 +1519,10 @@
                 "language": "GDScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T06:29:49Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "Maaack",
                 "repo": "Godot-Game-Template",
-                "stars": 1761,
+                "stars": 1763,
                 "topics": [
                   "game-development",
                   "godot",
@@ -1917,10 +1917,10 @@
                 "language": "GDScript",
                 "license": "MIT",
                 "last_commit": "2026-11-25T00:26:25Z",
-                "open_issues": 86,
+                "open_issues": 87,
                 "owner": "godotengine",
                 "repo": "godot-demo-projects",
-                "stars": 9857,
+                "stars": 9864,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -1941,7 +1941,7 @@
                 "open_issues": 4,
                 "owner": "gdquest-demos",
                 "repo": "godot-open-rpg",
-                "stars": 3096,
+                "stars": 3097,
                 "topics": [
                   "combat",
                   "game",
@@ -2149,7 +2149,7 @@
                 "open_issues": 8,
                 "owner": "godot-extended-libraries",
                 "repo": "godot-realistic-water",
-                "stars": 990,
+                "stars": 991,
                 "topics": [
                   "godot",
                   "godot-demo",
@@ -2320,10 +2320,10 @@
                 "language": "GDScript",
                 "license": "MIT",
                 "last_commit": "2026-11-19T13:48:33Z",
-                "open_issues": 189,
+                "open_issues": 190,
                 "owner": "dialogic-godot",
                 "repo": "dialogic",
-                "stars": 6197,
+                "stars": 6201,
                 "topics": [
                   "addon",
                   "dialogic",
@@ -2354,7 +2354,7 @@
                 "open_issues": 96,
                 "owner": "TokisanGames",
                 "repo": "Terrain3D",
-                "stars": 4890,
+                "stars": 4942,
                 "topics": [
                   "game-development",
                   "gamedev",
@@ -2390,7 +2390,7 @@
                 "open_issues": 2,
                 "owner": "nathanhoad",
                 "repo": "godot_dialogue_manager",
-                "stars": 4012,
+                "stars": 4013,
                 "topics": [
                   "addon",
                   "csharp",
@@ -2417,11 +2417,11 @@
                 "id": 559228411,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T18:36:38Z",
+                "last_commit": "2026-11-29T22:20:59Z",
                 "open_issues": 57,
                 "owner": "ramokz",
                 "repo": "phantom-camera",
-                "stars": 3685,
+                "stars": 3687,
                 "topics": [
                   "addon",
                   "camera",
@@ -2481,7 +2481,7 @@
                 "open_issues": 58,
                 "owner": "limbonaut",
                 "repo": "limboai",
-                "stars": 3148,
+                "stars": 3156,
                 "topics": [
                   "artificial-intelligence",
                   "behavior-tree",
@@ -2509,7 +2509,7 @@
                 "open_issues": 72,
                 "owner": "HungryProton",
                 "repo": "scatter",
-                "stars": 3048,
+                "stars": 3047,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -2556,12 +2556,41 @@
                 "open_issues": 195,
                 "owner": "Zylann",
                 "repo": "godot_heightmap_plugin",
-                "stars": 2302,
+                "stars": 2304,
                 "topics": [
                   "game-development",
                   "godot-engine",
                   "heightmap",
                   "terrain"
+                ]
+              },
+              "first_seen": "2026-08-28T20:49:50.226Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Maaack's Game Template Plugin",
+              "description": "Template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
+                "homepage": null,
+                "id": 532688403,
+                "language": "GDScript",
+                "license": "MIT",
+                "last_commit": "2026-11-24T06:29:49Z",
+                "open_issues": 13,
+                "owner": "Maaack",
+                "repo": "Godot-Game-Template",
+                "stars": 1763,
+                "topics": [
+                  "game-development",
+                  "godot",
+                  "godot-addon",
+                  "godot-plugin",
+                  "godot-template",
+                  "godot4",
+                  "template-project"
                 ]
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -2592,35 +2621,6 @@
             },
             {
               "node_type": "item",
-              "title": "Maaack's Game Template Plugin",
-              "description": "Template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
-                "homepage": null,
-                "id": 532688403,
-                "language": "GDScript",
-                "license": "MIT",
-                "last_commit": "2026-11-24T06:29:49Z",
-                "open_issues": 12,
-                "owner": "Maaack",
-                "repo": "Godot-Game-Template",
-                "stars": 1761,
-                "topics": [
-                  "game-development",
-                  "godot",
-                  "godot-addon",
-                  "godot-plugin",
-                  "godot-template",
-                  "godot4",
-                  "template-project"
-                ]
-              },
-              "first_seen": "2026-08-28T20:49:50.226Z"
-            },
-            {
-              "node_type": "item",
               "title": "NobodyWho",
               "description": "Local large language models (LLMs) for \"AI-powered\" NPC dialogue.",
               "children": [],
@@ -2635,7 +2635,7 @@
                 "open_issues": 20,
                 "owner": "nobodywho-ooo",
                 "repo": "nobodywho",
-                "stars": 1714,
+                "stars": 1715,
                 "topics": [
                   "ai",
                   "expo",
@@ -2698,7 +2698,7 @@
                 "open_issues": 122,
                 "owner": "CraterCrash",
                 "repo": "godot-orchestrator",
-                "stars": 1663,
+                "stars": 1664,
                 "topics": [
                   "godot",
                   "godot-engine",
@@ -2753,7 +2753,7 @@
                 "open_issues": 25,
                 "owner": "viniciusgerevini",
                 "repo": "godot-aseprite-wizard",
-                "stars": 1407,
+                "stars": 1408,
                 "topics": [
                   "animation",
                   "aseprite",
@@ -2795,11 +2795,11 @@
                 "id": 546211411,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-23T17:31:45Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-30T19:04:18Z",
+                "open_issues": 34,
                 "owner": "godot-gdunit-labs",
                 "repo": "gdUnit4",
-                "stars": 1322,
+                "stars": 1325,
                 "topics": [
                   "game-development",
                   "gdscript",
@@ -2813,6 +2813,33 @@
                   "unit-test",
                   "unittest",
                   "unittest-framework"
+                ]
+              },
+              "first_seen": "2026-08-28T20:49:50.226Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Netfox",
+              "description": "Multiplayer timing, rollback and other multiplayer features.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Addons for building multiplayer games with Godot",
+                "homepage": "https://foxssake.github.io/netfox/",
+                "id": 672370136,
+                "language": "GDScript",
+                "license": "MIT",
+                "last_commit": "2026-11-23T13:27:01Z",
+                "open_issues": 56,
+                "owner": "foxssake",
+                "repo": "netfox",
+                "stars": 1143,
+                "topics": [
+                  "godot",
+                  "godot-engine",
+                  "multiplayer",
+                  "netcode",
+                  "online-game"
                 ]
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -2840,33 +2867,6 @@
             },
             {
               "node_type": "item",
-              "title": "Netfox",
-              "description": "Multiplayer timing, rollback and other multiplayer features.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Addons for building multiplayer games with Godot",
-                "homepage": "https://foxssake.github.io/netfox/",
-                "id": 672370136,
-                "language": "GDScript",
-                "license": "MIT",
-                "last_commit": "2026-11-23T13:27:01Z",
-                "open_issues": 56,
-                "owner": "foxssake",
-                "repo": "netfox",
-                "stars": 1140,
-                "topics": [
-                  "godot",
-                  "godot-engine",
-                  "multiplayer",
-                  "netcode",
-                  "online-game"
-                ]
-              },
-              "first_seen": "2026-08-28T20:49:50.226Z"
-            },
-            {
-              "node_type": "item",
               "title": "Input Helper",
               "description": "A helper for detecting input devices and remapping controls. (Godot 3 and 4)",
               "children": [],
@@ -2881,7 +2881,7 @@
                 "open_issues": 13,
                 "owner": "nathanhoad",
                 "repo": "godot_input_helper",
-                "stars": 1122,
+                "stars": 1123,
                 "topics": [
                   "addon",
                   "csharp",
@@ -2992,8 +2992,8 @@
                 "id": 730499575,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:56:03Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-30T08:11:15Z",
+                "open_issues": 6,
                 "owner": "func-godot",
                 "repo": "func_godot_plugin",
                 "stars": 905,
@@ -3017,7 +3017,7 @@
                 "open_issues": 46,
                 "owner": "friflo",
                 "repo": "Friflo.Engine.ECS",
-                "stars": 826,
+                "stars": 828,
                 "topics": [
                   "csharp",
                   "data-oriented",
@@ -3224,7 +3224,7 @@
                 "open_issues": 1,
                 "owner": "shomykohai",
                 "repo": "quest-system",
-                "stars": 478,
+                "stars": 479,
                 "topics": [
                   "game-development",
                   "gamedev",
@@ -3254,10 +3254,10 @@
                 "language": "GDScript",
                 "license": "MIT",
                 "last_commit": "2024-09-15T18:36:51Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "Eneskp3441",
                 "repo": "Shaker",
-                "stars": 462,
+                "stars": 463,
                 "topics": [
                   "godot",
                   "godot-engine",
@@ -3278,7 +3278,7 @@
                 "id": 261897731,
                 "language": "GDScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T20:25:47Z",
+                "last_commit": "2026-11-30T21:13:02Z",
                 "open_issues": 19,
                 "owner": "alessandrofama",
                 "repo": "wwise-godot-integration",
@@ -3328,11 +3328,11 @@
                 "id": 757765936,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-03T18:10:22Z",
+                "last_commit": "2026-11-30T12:06:32Z",
                 "open_issues": 14,
                 "owner": "H2xDev",
                 "repo": "GodotVMF",
-                "stars": 422,
+                "stars": 421,
                 "topics": [
                   "game-dev",
                   "godot",
@@ -3451,7 +3451,7 @@
                 "open_issues": 0,
                 "owner": "Rubonnek",
                 "repo": "dialogue-engine",
-                "stars": 358,
+                "stars": 357,
                 "topics": [
                   "dialogue",
                   "dialogue-system",
@@ -3503,7 +3503,7 @@
                 "open_issues": 10,
                 "owner": "fbcosentino",
                 "repo": "godot-simplified-flightsim",
-                "stars": 313,
+                "stars": 312,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -3693,7 +3693,7 @@
                 "open_issues": 0,
                 "owner": "Rubonnek",
                 "repo": "quest-manager",
-                "stars": 203,
+                "stars": 202,
                 "topics": [
                   "godot",
                   "godot-addon",
@@ -3745,7 +3745,7 @@
                 "id": 828018865,
                 "language": "GDScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:35:25Z",
+                "last_commit": "2026-11-30T22:19:01Z",
                 "open_issues": 1,
                 "owner": "SproutyLabs",
                 "repo": "SproutyDialogs",
@@ -3844,7 +3844,7 @@
                 "open_issues": 1,
                 "owner": "Kelpekk",
                 "repo": "Juicee",
-                "stars": 174,
+                "stars": 175,
                 "topics": [
                   "addon",
                   "feel",
@@ -3893,6 +3893,39 @@
             },
             {
               "node_type": "item",
+              "title": "Konado",
+              "description": "A dialogue creation toolkit with templates to help you quickly build Visual Novels, Gal Games, RPGs and other story‑driven projects.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Konado is a dialogue creation toolkit for the Godot Engine, with templates and a dialogue manager to help you quickly build Visual Novels, Gal Games, RPGs and other story‑driven projects.",
+                "homepage": "https://godothub.com/oss/konado",
+                "id": 965576077,
+                "language": "GDScript",
+                "license": "MIT",
+                "last_commit": "2026-11-24T01:40:29Z",
+                "open_issues": 18,
+                "owner": "godothub",
+                "repo": "konado",
+                "stars": 147,
+                "topics": [
+                  "galgame",
+                  "game-development",
+                  "gdscript",
+                  "godot",
+                  "godot-addon",
+                  "godot-engine",
+                  "godot-plugin",
+                  "godot4",
+                  "godotengine",
+                  "visual-novel",
+                  "visual-novel-engine"
+                ]
+              },
+              "first_seen": "2026-08-28T20:49:50.226Z"
+            },
+            {
+              "node_type": "item",
               "title": "GDGIFExporter",
               "description": "GIF exporter made entirely in GDScript.",
               "children": [],
@@ -3913,39 +3946,6 @@
                   "gif-library",
                   "godot",
                   "godot-engine"
-                ]
-              },
-              "first_seen": "2026-08-28T20:49:50.226Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Konado",
-              "description": "A dialogue creation toolkit with templates to help you quickly build Visual Novels, Gal Games, RPGs and other story‑driven projects.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Konado is a dialogue creation toolkit for the Godot Engine, with templates and a dialogue manager to help you quickly build Visual Novels, Gal Games, RPGs and other story‑driven projects.",
-                "homepage": "https://godothub.com/oss/konado",
-                "id": 965576077,
-                "language": "GDScript",
-                "license": "MIT",
-                "last_commit": "2026-11-24T01:40:29Z",
-                "open_issues": 18,
-                "owner": "godothub",
-                "repo": "konado",
-                "stars": 146,
-                "topics": [
-                  "galgame",
-                  "game-development",
-                  "gdscript",
-                  "godot",
-                  "godot-addon",
-                  "godot-engine",
-                  "godot-plugin",
-                  "godot4",
-                  "godotengine",
-                  "visual-novel",
-                  "visual-novel-engine"
                 ]
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -4901,7 +4901,7 @@
                 "open_issues": 6,
                 "owner": "OBKF",
                 "repo": "Godot-Trail-System",
-                "stars": 369,
+                "stars": 368,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -5946,7 +5946,7 @@
                 "open_issues": 6,
                 "owner": "gdquest-demos",
                 "repo": "godot-shaders",
-                "stars": 4253,
+                "stars": 4255,
                 "topics": [
                   "game",
                   "game-assets",
@@ -6114,7 +6114,7 @@
                 "open_issues": 257,
                 "owner": "Zylann",
                 "repo": "godot_voxel",
-                "stars": 4197,
+                "stars": 4202,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:49:50.226Z"
@@ -6135,7 +6135,7 @@
                 "open_issues": 0,
                 "owner": "GodotSteam",
                 "repo": "GodotSteam",
-                "stars": 3775,
+                "stars": 3776,
                 "topics": [
                   "game-development",
                   "gamedev",
@@ -6221,7 +6221,7 @@
                 "open_issues": 22,
                 "owner": "appsinacup",
                 "repo": "godot-rapier-physics",
-                "stars": 1059,
+                "stars": 1060,
                 "topics": [
                   "2d",
                   "3d",
@@ -6995,7 +6995,7 @@
             "id": 242981223,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T06:23:48Z",
+            "last_commit": "2026-11-30T14:46:15Z",
             "open_issues": 20,
             "owner": "JetBrains",
             "repo": "godot-support",
@@ -7103,7 +7103,7 @@
             "language": "Lua",
             "license": "Apache-2.0",
             "last_commit": "2026-09-14T10:54:28Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "Mathijs-Bakker",
             "repo": "godotdev.nvim",
             "stars": 131,
@@ -7701,8 +7701,8 @@
             "id": 962619408,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:51:34Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-30T14:28:22Z",
+            "open_issues": 10,
             "owner": "shipth-is",
             "repo": "cli",
             "stars": 296,
@@ -7973,7 +7973,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:44:19.596Z",
+    "last_updated": "2026-11-30T22:26:50.089Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of free/libre plugins, scripts and add-ons for Godot",
@@ -7985,7 +7985,7 @@
       "open_issues": 105,
       "owner": "Calinou",
       "repo": "awesome-godot",
-      "stars": 11049,
+      "stars": 11051,
       "topics": [
         "awesome",
         "awesome-list",
